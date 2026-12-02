@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f172a,50:1e3a8a,100:7c3aed&text=Pranav%20Motesha&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=AI%20%26%20ML%20Undergrad%20%C2%B7%20Full-Stack%20Developer&descAlignY=58&descSize=18" alt="Pranav Motesha" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f172a,50:1e3a8a,100:7c3aed&text=Pranav%20Motesha&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=AI%20and%20ML%20Undergrad%20%C2%B7%20Full-Stack%20Developer&descAlignY=58&descSize=18" alt="Pranav Motesha" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=7C3AED&center=true&vCenter=true&width=620&lines=I+build+ML+models+and+the+systems+that+use+them.;Shipped+2+live+systems+for+a+real+business.;PyTorch+%C2%B7+React+%C2%B7+TypeScript+%C2%B7+PostgreSQL" alt="Typing intro"/></a>
 
