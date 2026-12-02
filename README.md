@@ -52,7 +52,7 @@ I'm a third-year **B.Tech AI & ML** student at MLR Institute of Technology, Hyde
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=im-notpranav&bg_color=0d1117&color=a78bfa&line=7c3aed&point=ffffff&area=true&area_color=7c3aed&hide_border=true" alt="Contribution graph" width="100%"/>
+  <img src="https://streak-stats.demolab.com?user=im-notpranav&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub streak"/>
 </p>
 
 <div align="center">
